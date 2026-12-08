@@ -17,6 +17,13 @@ nav_order: 3
 Release 1-7-5
 -------------
 
+Example IOC build is now gated behind BUILD_IOCS=NO flag. Can be changed with
+a CONFIG_SITE.local file
+
+Module now installs a cfg file defining the BUSY_IOC_LIBS and BUSY_IOC_DBDS 
+macros. These can be used in downstream Makefiles to automatically define the
+correct IOC dependencies.
+
 Device and record support tables now use the typed `dset` / `drvet` / `rset`
 forms (`USE_TYPED_RSET` / `USE_TYPED_DSET` / `USE_TYPED_DRVET`), eliminating
 the legacy `DEVSUPFUN` casts that newer C and C++ toolchains reject. The busy
